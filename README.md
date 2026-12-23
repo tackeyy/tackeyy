@@ -4,6 +4,8 @@
 
 **Founder & CEO at [Wedge AI, Inc.](https://wedgeai.co.jp/)** — engineer turned operator, building AI-native companies.
 
+Wedge AI, Inc. provides **[AI Native Ops](https://wedgeai.co.jp/business/)**, an AI operations partner for small and mid-sized companies (roughly 50–1,000 employees): we rebuild business processes so AI does the work and people handle only the judgment calls and approvals. It runs on **[Company OS](https://wedgeai.co.jp/company-os/)**, our execution platform that routes approvals to people and logs every run and approval. As part of AI Native Ops, we also take on business operations for our clients, and we are building an AI-native ERP product based on that work. Company profile: https://wedgeai.co.jp/company/
+
 I run a company where AI agents do real back-office and client work, and I open-source the tooling that makes that output trustworthy enough to ship.
 
 #### Featured

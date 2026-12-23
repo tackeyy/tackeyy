@@ -2,7 +2,9 @@
 
 ### 瀧田 雄介（Yusuke Takita）
 
-**[株式会社Wedge AI](https://wedgeai.co.jp/) 代表取締役** — エンジニア出身の経営者。AIネイティブな会社をつくっています。
+**[Wedge AI株式会社](https://wedgeai.co.jp/) 代表取締役** — エンジニア出身の経営者。AIネイティブな会社をつくっています。
+
+Wedge AI株式会社は、中小〜中堅企業（おおむね50〜1,000名規模）向けの業務のAIパートナー「[AI Native Ops](https://wedgeai.co.jp/business/)」を提供しています。AIで業務を代替する形を作り、判断や承認だけを人が担う運用まで仕上げます。仕組みは、承認を人に委ね、すべての実行と承認を記録する実行基盤「[Company OS](https://wedgeai.co.jp/company-os/)」の上で動かします。AI Native Opsの一環として業務の受託も行い、その運用をもとに、AIネイティブなERPを製品として開発していきます。会社概要: https://wedgeai.co.jp/company/
 
 AIエージェントが実際にバックオフィスと顧客向けの仕事を担う会社を経営しながら、AIの成果物を顧客に出せる品質へ引き上げるツールをオープンソースで公開しています。
 
